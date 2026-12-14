@@ -1195,3 +1195,9 @@ https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/C1649DB51045000/ntoskrn
 https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/45D9E6CE1047000/ntoskrnl.exe
 https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/CB94C2701450000/ntoskrnl.exe
 https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/5875E70D1459000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/6B13AC2C81e000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/E78894BCa6e000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/39584DE71045000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/30118B441450000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/F93100871459000/ntoskrnl.exe
+https://msdl.microsoft.com/download/symbols/ntoskrnl.exe/6A9CA7B281f000/ntoskrnl.exe
